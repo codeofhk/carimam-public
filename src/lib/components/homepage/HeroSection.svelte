@@ -85,7 +85,7 @@
             <circle cx="8" cy="14" r="4.5" stroke="#111" stroke-width="2" />
             <line x1="18" y1="7" x2="18" y2="21" stroke="#111" stroke-width="2" stroke-linecap="round" />
           </svg>
-          <span class="mini-title">Carbonfact</span>
+          <span class="mini-title">Carimam</span>
         </div>
 
         {#each sidebarSections as section,id (id)}

@@ -81,6 +81,44 @@
       logo: '/images/logos/aws-redshift.png'
     }
   ];
+  
+  const footerRoutes: Record<string, string> = {
+    // Existing pages
+    'Platform overview': '/platform',
+    'LCA Engine': '/lca-engine',
+    'Interactive platform': '/interactive-platform',
+    'Data ingestion': '/data-consolidation',
+    'Customer Journey': '/customer-journey',
+    'Onboarding and Services': '/onboarding-and-services',
+    
+    // Resources
+    'Policy & Regulations hub': '/resources/textile-dpp-requirements/',
+    'CSRD for fashion brands': '/coming-soon?feature=CSRD%20for%20Fashion%20Brands',
+    'Carimam blog': '/resources',
+    'Carbon footprint of a dress': '/coming-soon?feature=Carbon%20Footprint%20of%20a%20Dress',
+    'Carbon footprint of a t-shirt': '/coming-soon?feature=Carbon%20Footprint%20of%20a%20T-shirt',
+    'Guide: LCA in fashion and textile': '/resources/digital-product-passport-fashion/',
+    'Guide: Carbon Accounting for fashion': '/resources/prepare-fashion-brand-textile-dpp/',
+    
+    // Company
+    'Pricing': '/pricing',
+    'About us': '/about-us',
+    'Customers': '/coming-soon?feature=Customers',
+    'Legal notice': '/coming-soon?feature=Legal%20Notice',
+    'Privacy Policy': 'privacy-policy',
+    'Terms': '/terms-of-service',
+    'Careers': '/careers',
+    'Contact us': '/contact-us',
+
+    // Solutions
+    'Product LCA': '/product-lca',
+    'Carbon Accounting': '/carbon-accouting-fashion',
+    'Sustainability reporting': '/sustainable-reporting-textile',
+
+    // Pages under development
+    'New features': '/coming-soon?feature=New%20Features',
+  };
+
   const footerLinks = {
     Platform: [
       'Platform overview',
@@ -162,7 +200,7 @@
           <div class="footer-column">
             <h3>{category}</h3>
             {#each links as link}
-              <a href="/">{link}</a>
+              <a href={footerRoutes[link] ?? '/'}>{link}</a>
             {/each}
           </div>
         {/each}
